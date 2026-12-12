@@ -1,6 +1,6 @@
 # InstaBids plugin for Claude
 
-InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and get multiple written quotes on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
+InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
 
 Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.
 
@@ -31,7 +31,8 @@ Then press **Authenticate** and sign in with your InstaBids homeowner account (O
 - **Skill `compare-contractor-bids`**: reads and compares the bids on your job, item by item.
 
 ## Tools
-No-account tools: how_instabids_works, bid_checklist, check_service_area, permit_facts, start_job, job_status. More after you sign in: your jobs, intake questions, bids, and publishing with your OK.
+- **No-account public server** (`https://instabids.ai/api/agent/public-mcp`): `how_instabids_works`, `bid_checklist`, `check_service_area`, `permit_facts`, `start_job`, `ask_next`, `answer_intake`, `job_status`, `reissue_claim_link`, `draft_full_bid_card`. Starts a private draft and returns a one-hour link for the homeowner to open and send themselves.
+- **Full connector** (`https://instabids.ai/api/agent/mcp`, OAuth 2.1): adds `how_contractors_join`, `job_guidance`, `list_my_jobs`, `get_job_status`, `list_bids`, `prepare_publish`, `request_approval`, `check_approval`, `get_home_profile`, `list_home_photos`, `get_project_history`, `get_updates`, `save_home_fact`, `add_home_photo`.
 
 Only you can send a request to contractors, by signing in to InstaBids. Claude cannot send it, choose a bid or contact a contractor.
 
